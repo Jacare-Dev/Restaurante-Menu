@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Portfólio">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Portfólio Web</title>
+</head>
+<body>
+
+    <header>
+        <h1>Minha Playlist</h1>
+    </header>
+
+    <main>
+        <section class="music-player">
+            <h2>Tocando Agora</h2>
+            <audio controls id="audioPlayer">
+                Seu navegador não suporta o elemento de áudio.
+            </audio>
+            <div class="current-track-info">
+                <span id="currentTrackName">Nenhuma música selecionada</span>
+            </div>
+        </section>
+
+        <section class="add-music">
+            <h2>Adicionar Nova Música</h2>
+            <form id="addMusicForm">
+                <input type="text" id="musicName" placeholder="Nome da Música" required>
+                <input type="url" id="musicUrl" placeholder="Link da Música (URL)" required>
+                <button type="submit">Adicionar à Playlist</button>
+            </form>
+        </section>
+
+        <section class="playlist-section">
+            <h2>Minhas Músicas</h2>
+            <ul id="playlist">
+                </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Minha Playlist Pessoal</p>
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
